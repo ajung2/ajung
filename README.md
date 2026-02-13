@@ -1,4 +1,4 @@
-# Hey, I'm Alexander Jung 👋
+# Hi there 👋
 
 🛒 Senior Magento 2 Developer specializing in e-commerce solutions, custom module development, and the Hyvä theme ecosystem.
 
